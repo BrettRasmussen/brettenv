@@ -20,6 +20,7 @@ opt.ignorecase = true
 opt.smartcase = true
 opt.incsearch = true
 opt.shortmess:append("S")
+opt.ttimeoutlen = 10
 
 -- Buffers & Tabs
 opt.hidden = true
